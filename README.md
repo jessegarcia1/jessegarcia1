@@ -1,4 +1,4 @@
-### Hello!!!
+### Hello!
 
 My name is Jesse and thanks for finding my GitHub! I am a software developer working on learning more about the industry and just trying to have fun with the work I do.
 
